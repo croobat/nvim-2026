@@ -1,10 +1,7 @@
 return {
-  {
-    "folke/snacks.nvim",
-    event = "VeryLazy",
-
-    opts = {
-      scroll = { enabled = false },
-    },
+  "folke/snacks.nvim",
+  opts = {
+    scroll = { enabled = false },
+    indent = { animate = { enabled = false } },
   },
 }

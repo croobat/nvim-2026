@@ -1,0 +1,14 @@
+{
+  "Console Log": {
+    "prefix": "cl",
+    "body": "console.log(${0})"
+  },
+  "tony": {
+    "prefix": "tony",
+    "body": "// TONY ELIMINAR"
+  },
+  "tonyc": {
+    "prefix": "tonyc",
+    "body": "{/* TONY ELIMINAR */}"
+  }
+}
